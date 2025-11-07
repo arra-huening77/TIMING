@@ -1,0 +1,171 @@
+*{
+    margin:  0;
+    padding:  0;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    box-sizing: border-box;
+}
+.container{
+    width: 100vw;
+    height: 100vh;
+    background-image: url(images/background.png);
+    background-size: cover;
+    padding: 0 8%;
+}
+.logo{
+    width: 120px;
+    cursor: pointer;
+    padding: 10px;
+
+}
+.content{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+}
+.content h1{
+    font-size: 64px;
+    font-weight: 600;
+}
+.content span{
+    color:red
+}
+.calendar{
+    width: 200px;
+}
+input[type="date"] {
+  padding: 10px 15px;
+  font-size: 16px;
+  border: 1px solid #06040e;
+  border-radius: 8px;
+  background-color: transparent;
+  color: white;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+input[type="date"]:focus {
+  border-color: white;
+  background-color: transparent;
+}
+.deadline button{
+     float: right;
+     background-color: transparent;
+     outline: none;
+     padding: 10px 15px;
+  font-size: 16px;
+  border: 1px solid #06040e;
+  border-radius: 8px;
+  background-color: transparent;
+  color: white;
+  position: absolute;
+  top: 45px;
+  right: 30px;
+
+     
+}
+.deadline button:focus{
+    border-color: white;
+
+}
+.deadline label{
+    font-size: large;
+    color: rgb(240, 223, 223);
+}
+.deadline #calendar{
+    position: absolute;
+    right: 500px;
+    top: 45px;
+}
+#type{
+
+font-family:Georgia, 'Times New Roman', Times, serif;
+color: rgb(120, 158, 192);
+  font-size: 20px;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 2px solid black;
+  width: fit-content;
+  animation: blinkCaret 0.7s step-end infinite;
+}
+#res{
+    position: absolute;
+    top: 100px;
+    right: 400px;
+    font-size: 30px;
+    font-weight: 600;
+    color: rgb(194, 54, 54);
+}
+.img{
+  width: 100px;
+  right: 10px;
+  position: absolute;
+  /* s */
+  bottom: 0;
+  animation: up 3s linear infinite;
+}
+@keyframes up {
+  0%{
+    bottom: 0;
+    opacity: 0;
+  }
+  100%{
+    bottom: 105%;
+
+    opacity: 1;
+
+  }
+  
+}
+/* .motivation{
+    width: 200px;
+    height: 200px;
+    background-color: beige;
+    position: absolute;
+} */
+/* Logo Carousel */
+.tag-list {
+  width: 100%;
+  overflow: hidden;
+  position: absolute;
+  bottom: 10px;
+  background: #222;
+  margin:  0;
+
+}
+
+.tag-list .inner {
+  display: flex;
+  animation: scroll 20s linear infinite;
+}
+
+.tag {
+  display: flex;
+  align-items: center;
+  padding: 0.7rem 2rem;
+  color: whitesmoke;
+  white-space: nowrap;
+  font-size: 1.2rem;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+
+/* @media (max-width: 480px) {
+  .wrapper .content ol {
+    --height: 2.5em;
+  }
+} */
+
+/* .tag img {
+  height: 100px;
+  object-fit: contain;
+  transition: transform 0.4s;
+} */
